@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Terrazen",
+  "description": "Aplikasi pembagian leads real-time untuk sales dengan notifikasi instan, sensor nomor telepon otomatis, serta history log aktivitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
